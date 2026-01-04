@@ -37,3 +37,7 @@ ENV/
 .idea/
 *.swp
 *.swo
+*.iml
+*.ipr
+*.iws
+.DS_Store
